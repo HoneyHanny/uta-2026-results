@@ -19,3 +19,7 @@ python3 build.py
 - Reading `00:00:00.00` as DNF is an inference; some may be DNS.
 - 107 bib-only placeholder rows are excluded (inferred unused bibs).
 - Positions and gaps are calculated here and are not official ranks.
+
+## License
+The code (`build.py`, `template.html`) is MIT licensed, see `LICENSE`.
+The results in `data.txt` come from RaceTech PH and the event organizers. They are not covered by this license and remain theirs.
