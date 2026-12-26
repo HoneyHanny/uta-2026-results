@@ -1,0 +1,302 @@
+<title>Ultra Trail Alegria 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+/* Layout: forest header, summary tiles, field-by-distance bars, no-time roster, then filterable finisher results */
+:root{
+  --bg:#eef2ef; --surface:#ffffff; --ink:#132019; --muted:#55645b; --line:#dbe2dc; --soft:#f4f7f5;
+  --finish:#0b74a8; --dnf:#e0661a; --head:#143022; --head-ink:#f1f7f2; --head-muted:#b4cbbb;
+  --sans:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --cond:"Barlow Condensed","Barlow","Arial Narrow",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1411; --surface:#161e19; --ink:#e9efea; --muted:#9baaa0; --line:#2a362f; --soft:#1c2620;
+  --finish:#2a93c8; --dnf:#d9661f; --head:#1a2b20; --head-ink:#f1f7f2; --head-muted:#a9c0b0; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1411; --surface:#161e19; --ink:#e9efea; --muted:#9baaa0; --line:#2a362f; --soft:#1c2620;
+  --finish:#2a93c8; --dnf:#d9661f; --head:#1a2b20; --head-ink:#f1f7f2; --head-muted:#a9c0b0; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans)}
+.wrap{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{background:var(--head);color:var(--head-ink);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+header .wrap{padding-block:32px 28px}
+.when{margin:0 0 4px;color:var(--head-muted);font-weight:500}
+h1{font:700 clamp(40px,9vw,68px)/.95 var(--cond);margin:0;text-transform:uppercase;letter-spacing:.01em;text-wrap:balance}
+.sub{margin:12px 0 0;max-width:60ch;color:var(--head-muted)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+nav a{color:var(--head-ink);text-decoration:none;border:1px solid var(--head-muted);border-radius:3px;padding:5px 12px;font-weight:500}
+nav a:hover{text-decoration:underline}
+main.wrap{padding-block:20px 48px;display:flex;flex-direction:column;gap:32px}
+section{min-width:0;scroll-margin-top:12px}
+h2{font:700 28px/1.1 var(--cond);margin:0 0 4px;text-transform:uppercase;letter-spacing:.02em}
+.lede{margin:0 0 12px;color:var(--muted);max-width:68ch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px;min-width:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.stat{background:var(--surface);padding:14px 16px}
+.stat b{display:block;font:700 40px/1.05 var(--cond)}
+.stat span{color:var(--muted)}
+.key{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.key.fin{background:var(--finish)} .key.non{background:var(--dnf)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px}
+.fgrid{display:flex;flex-direction:column}
+.frow,.fhead{display:grid;grid-template-columns:64px minmax(0,1fr) 62px 62px 58px;gap:10px;align-items:center}
+.fhead{font-size:13px;color:var(--muted);padding:0 0 4px;border-bottom:1px solid var(--line)}
+.fhead span:nth-child(n+3){text-align:right}
+.frow{background:none;border:0;border-bottom:1px solid var(--line);color:inherit;font:inherit;padding:10px 0;cursor:pointer;text-align:left}
+.frow:last-child{border-bottom:0}
+.frow:hover{background:var(--soft)}
+.fd{font:700 20px/1 var(--cond);white-space:nowrap}
+.track{display:block;min-width:0}
+.bar{display:flex;gap:2px;height:16px}
+.seg{display:block;min-width:3px}
+.seg.fin{background:var(--finish)} .seg.non{background:var(--dnf);border-radius:0 4px 4px 0}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.dnfgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.dgroup{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px;min-width:0}
+.dgroup h3{display:flex;justify-content:space-between;margin:0;font:700 22px/1.2 var(--cond);padding-bottom:8px;border-bottom:3px solid var(--dnf)}
+.dgroup ul{list-style:none;margin:0;padding:0}
+.dgroup li{padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.dgroup li:last-child{border-bottom:0;padding-bottom:0}
+.nm{display:block;font-weight:500}
+.meta{display:block;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.flag{display:block;font-size:13px;margin-top:4px;padding:5px 7px;background:var(--soft);border-radius:3px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.segc{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:5px;padding:3px;gap:2px}
+.segc button{border:0;background:none;color:var(--ink);font:500 14px var(--sans);padding:6px 11px;border-radius:3px;cursor:pointer;white-space:nowrap}
+.segc button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+#q{flex:1 1 200px;min-width:0;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:8px 12px;font:15px var(--sans)}
+:focus-visible{outline:2px solid var(--finish);outline-offset:2px}
+.stack{display:flex;flex-direction:column;gap:14px;min-width:0}
+.podium{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+h4{margin:0 0 6px;font:700 18px/1.2 var(--cond);text-transform:uppercase;letter-spacing:.04em}
+.pod{display:grid;grid-template-columns:18px 72px minmax(0,1fr);gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.pl{font:700 24px/1 var(--cond)}
+.bib{position:relative;display:block;text-align:center;border:1.5px solid var(--ink);border-radius:4px;padding:11px 4px 4px;font:700 19px/1 var(--cond);font-variant-numeric:tabular-nums}
+.bib::before,.bib::after{content:"";position:absolute;top:3px;width:4px;height:4px;border-radius:50%;background:var(--line);border:1px solid var(--muted)}
+.bib::before{left:4px} .bib::after{right:4px}
+.pod .t{font-variant-numeric:tabular-nums;color:var(--muted)}
+.plot{display:grid;grid-template-columns:28px minmax(0,1fr);gap:6px;margin-top:18px}
+.yax{position:relative;height:150px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.yax span{position:absolute;right:0;transform:translateY(50%);line-height:1}
+.area{position:relative;height:150px;display:flex;border-bottom:1px solid var(--muted)}
+.grid{position:absolute;left:0;right:0;height:1px;background:var(--line)}
+.col{position:relative;flex:1;min-width:0;height:100%;display:flex;align-items:flex-end;justify-content:center;padding:0 1px}
+.col i{display:block;width:100%;max-width:24px;background:var(--finish);border-radius:4px 4px 0 0}
+.col:hover i,.col:focus-visible i{filter:brightness(1.2)}
+.xax{grid-column:2;display:flex;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.xax span{flex:1;min-width:0;text-align:center;white-space:nowrap}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:13px;font-weight:600;color:var(--muted);padding:6px 8px;border-bottom:1px solid var(--muted);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--soft)}
+.r{text-align:right;white-space:nowrap}
+td .meta{display:none}
+.tag{display:inline-block;font-size:13px;white-space:nowrap}
+.none{color:var(--muted)}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.notes h3{font:700 19px/1.2 var(--cond);margin:0 0 6px;text-transform:uppercase;letter-spacing:.03em}
+.notes ul{margin:0;padding-left:18px}
+.notes li{margin-bottom:6px}
+.src{margin:14px 0 0;overflow-wrap:anywhere}
+.src a{color:inherit}
+#tip{position:fixed;z-index:20;pointer-events:none;background:var(--ink);color:var(--surface);font-size:13px;padding:6px 9px;border-radius:4px;max-width:240px}
+@media (max-width:760px){
+  .dnfgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .notes{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .wide{display:none}
+  td .meta{display:block}
+  .frow,.fhead{grid-template-columns:58px minmax(0,1fr) 52px 48px;gap:8px}
+  .fd{font-size:18px}
+  .sh{display:none}
+  .card{padding:12px}
+  .segc button{padding:6px 9px}
+}
+@media (max-width:430px){.dnfgrid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+
+<header>
+  <div class="wrap">
+    <p class="when">Sunday, 29 November 2026 · Bakyard</p>
+    <h1>Ultra Trail Alegria</h1>
+    <p class="sub">Finishers and runners with no finish time over 8, 15, 30 and 50 km. An unofficial summary of the results posted on RaceTech PH.</p>
+    <nav aria-label="Sections"><a href="#dnf">No finish time</a><a href="#results">Finishers</a><a href="#notes">How to read this</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="Summary">
+    <div class="stat"><b>{{F}}</b><span><i class="key fin"></i>Finishers</span></div>
+    <div class="stat"><b>{{N}}</b><span><i class="key non"></i>No finish time (DNF or DNS, inferred)</span></div>
+    <div class="stat"><b>{{T}}</b><span>Named runners listed</span></div>
+    <div class="stat"><b>{{SHARE}}</b><span>Have a finish time</span></div>
+  </section>
+
+  <section>
+    <h2>By distance</h2>
+    <p class="lede">Select a distance to open its results.</p>
+    <div class="card">
+      <div class="legend"><span><i class="key fin"></i>Finished</span><span><i class="key non"></i>No finish time</span></div>
+      <div class="fhead"><span>Race</span><span>Runners</span><span>Finished</span><span>No time</span><span class="sh">Share</span></div>
+      <div class="fgrid">{{FIELD}}</div>
+    </div>
+  </section>
+
+  <section id="dnf">
+    <h2>No finish time · {{N}}</h2>
+    <p class="lede">The source shows 00:00:00.00 for these runners and does not say why. Reading them as DNF is an inference, and some may not have started (DNS).</p>
+    <div class="dnfgrid">{{DNF}}</div>
+  </section>
+
+  <section id="results">
+    <h2>Finishers</h2>
+    <p class="lede">Positions and gaps are calculated from the listed times and are not official ranks. Search covers all distances, including runners with no finish time.</p>
+    <div class="filters">
+      <div class="segc" role="group" aria-label="Distance" id="fd"><button type="button" data-v="50">50 km</button><button type="button" data-v="30">30 km</button><button type="button" data-v="15">15 km</button><button type="button" data-v="8">8 km</button></div>
+      <div class="segc" role="group" aria-label="Gender" id="fg"><button type="button" data-v="">All</button><button type="button" data-v="F">Women</button><button type="button" data-v="M">Men</button></div>
+      <input id="q" type="search" placeholder="Find a name or bib" aria-label="Find a runner by name or bib" autocomplete="off">
+    </div>
+    <div class="stack">
+      <div class="podium" id="podium"></div>
+      <div class="card" id="hist"></div>
+      <div class="card">
+        <h4 id="ttl"></h4>
+        <div class="scroll"><table><thead id="th"></thead><tbody id="tb"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" class="card">
+    <h2>How to read this</h2>
+    <div class="notes">
+      <div><h3>From the source</h3><ul>
+        <li>Names, bibs, gender, age group, finish times, date and the "Bakyard" label.</li>
+        <li>Age group appears only for runners the source lists in an age category.</li>
+        <li>Bib 15095 is listed in the 8 km results.</li>
+        <li>The name Christian Nacua has a finish time in both 15 km (bib 15086, listed female) and 50 km (bib 50086, listed male). Both are kept.</li>
+      </ul></div>
+      <div><h3>Inferred</h3><ul>
+        <li>A time of 00:00:00.00 means DNF or DNS.</li>
+        <li>107 rows with only a bib number and no time are left out as likely unused bibs: 8 km 24, 15 km 31, 30 km 25, 50 km 27.</li>
+        <li>Two 15 km runners with no time may have moved to the 50 km, based on matching names.</li>
+      </ul></div>
+      <div><h3>Calculated here</h3><ul>
+        <li>Positions and gaps combine the main and age-group lists for each distance, sorted by time. They are not official ranks.</li>
+        <li>The resulting top three women and men match the source's overall top three at every distance.</li>
+        <li>Shares are out of the {{T}} named runners.</li>
+      </ul></div>
+    </div>
+    <p class="src">Source: <a href="https://racetechph.com/uploadedresult/ultra-trail-alegria-2026" target="_blank" rel="noopener">racetechph.com/uploadedresult/ultra-trail-alegria-2026</a>, copied on 4 December 2026. The overall top threes, age-category entries and 30 km women's list were compared again on 5 December. Check the source for corrections.</p>
+  </section>
+</main>
+<div id="tip" role="status" hidden></div>
+
+<script type="application/json" id="data">{{DATA}}</script>
+<script>
+(function(){
+  var R = JSON.parse(document.getElementById('data').textContent);
+  var $ = function(id){ return document.getElementById(id); };
+  var state = {d:50, g:'', q:''};
+  var BIN = {8:15, 15:30, 30:30, 50:60};
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function fold(s){ return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(); }
+  function gap(sec){
+    var s = Math.round(sec), h = Math.floor(s/3600), m = Math.floor(s%3600/60), x = s%60;
+    var p = function(n){ return (n<10?'0':'')+n; };
+    return '+' + (h ? h+':'+p(m) : m) + ':' + p(x);
+  }
+  function clock(min){ return Math.floor(min/60) + ':' + ('0'+(min%60)).slice(-2); }
+  function finishers(){ return R.filter(function(r){ return r.d===state.d && r.s && (!state.g || r.g===state.g); }).sort(function(a,b){ return a.s-b.s; }); }
+
+  function podium(){
+    $('podium').innerHTML = ['F','M'].filter(function(g){ return !state.g || state.g===g; }).map(function(g){
+      var top = R.filter(function(r){ return r.d===state.d && r.g===g && r.s; }).sort(function(a,b){ return a.s-b.s; }).slice(0,3);
+      return '<div class="card"><h4>'+(g==='F'?'Women':'Men')+' · top 3</h4>' + top.map(function(r){
+        return '<div class="pod"><span class="pl">'+r.gp+'</span><span class="bib">'+r.b+'</span><span><span class="nm">'+esc(r.n)+'</span><span class="t">'+r.t+'</span></span></div>';
+      }).join('') + '</div>';
+    }).join('');
+  }
+
+  function hist(list){
+    var w = BIN[state.d], mins = list.map(function(r){ return r.s/60; });
+    var lo = Math.floor(Math.min.apply(null,mins)/w)*w, hi = (Math.floor(Math.max.apply(null,mins)/w)+1)*w;
+    var bins = [];
+    for (var a=lo; a<hi; a+=w) bins.push({a:a, n:0});
+    mins.forEach(function(m){ bins[Math.floor((m-lo)/w)].n++; });
+    var peak = Math.max.apply(null, bins.map(function(b){ return b.n; }));
+    var step = peak<=5 ? 1 : peak<=12 ? 2 : peak<=25 ? 5 : 10;
+    var top = Math.ceil(peak/step)*step, y = '', gl = '';
+    for (var v=0; v<=top; v+=step){
+      y += '<span style="bottom:'+(100*v/top)+'%">'+v+'</span>';
+      if (v) gl += '<b class="grid" style="bottom:'+(100*v/top)+'%"></b>';
+    }
+    var every = bins.length > 7 ? 2 : 1;
+    $('hist').innerHTML = '<h4>Finish-time spread · '+state.d+' km</h4>'
+      + '<div class="plot"><div class="yax" aria-hidden="true">'+y+'</div><div class="area">'+gl
+      + bins.map(function(b){
+          var t = clock(b.a)+' to under '+clock(b.a+w)+': '+b.n+(b.n===1?' finisher':' finishers');
+          return '<div class="col" tabindex="0" role="img" aria-label="'+t+'" data-tip="'+t+'"><i style="height:'+(100*b.n/top)+'%"></i></div>';
+        }).join('')
+      + '</div><div class="xax" aria-hidden="true">' + bins.map(function(b,i){ return '<span>'+(i%every?'':clock(b.a))+'</span>'; }).join('') + '</div></div>'
+      + '<p class="note">Finishers per '+(w===60?'1-hour':w+'-minute')+' band. Labels show the start of a band (hours:minutes).</p>';
+  }
+
+  function table(list, searching){
+    $('th').innerHTML = '<tr>'+(searching?'<th>Race</th>':'')+'<th>Pos</th><th>Runner</th><th class="wide">Bib</th><th class="wide">Gender pos</th><th class="wide">Age group</th><th class="r">Time</th>'+(searching?'':'<th class="r wide">Behind</th>')+'</tr>';
+    var lead = list.length ? list[0].s : 0;
+    $('tb').innerHTML = list.map(function(r){
+      var gp = r.s ? r.g+' '+r.gp : r.g;
+      var pos = r.s ? (state.g ? r.gp : r.p) : '–';
+      return '<tr>'+(searching?'<td>'+r.d+'&nbsp;km</td>':'')+'<td>'+pos+'</td><td><span class="nm">'+esc(r.n)+'</span><span class="meta">Bib '+r.b+' · '+gp+(r.a?' · '+r.a:'')+'</span></td>'
+        + '<td class="wide">'+r.b+'</td><td class="wide">'+gp+'</td><td class="wide"><span class="tag">'+(r.a||'<span class="none">–</span>')+'</span></td>'
+        + '<td class="r">'+(r.s?r.t:'<span class="none">No time</span>')+'</td>'
+        + (searching?'':'<td class="r wide">'+(r.s>lead?gap(r.s-lead):'–')+'</td>')+'</tr>';
+    }).join('') || '<tr><td colspan="8">No runner matches. Try part of a name or a bib number.</td></tr>';
+  }
+
+  function render(){
+    var q = fold(state.q.trim()), searching = !!q;
+    [['fd',String(state.d)],['fg',state.g]].forEach(function(p){
+      Array.prototype.forEach.call($(p[0]).children, function(b){ b.setAttribute('aria-pressed', String(b.dataset.v===p[1] && !(searching && p[0]==='fd'))); });
+    });
+    $('podium').hidden = $('hist').hidden = searching;
+    var list;
+    if (searching){
+      list = R.filter(function(r){ return (!state.g || r.g===state.g) && (fold(r.n).indexOf(q)>-1 || String(r.b).indexOf(q)>-1); })
+              .sort(function(a,b){ return b.d-a.d || (a.s||1e9)-(b.s||1e9); });
+      $('ttl').textContent = 'Search results · ' + list.length;
+    } else {
+      list = finishers(); podium(); hist(list);
+      $('ttl').textContent = state.d+' km finishers · ' + list.length;
+    }
+    table(list, searching);
+  }
+
+  $('fd').addEventListener('click', function(e){ var b=e.target.closest('button'); if(!b) return; state.d=+b.dataset.v; state.q=''; $('q').value=''; render(); });
+  $('fg').addEventListener('click', function(e){ var b=e.target.closest('button'); if(!b) return; state.g=b.dataset.v; render(); });
+  $('q').addEventListener('input', function(){ state.q=this.value; render(); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-go]'), function(b){
+    b.addEventListener('click', function(){ state.d=+b.dataset.go; state.q=''; $('q').value=''; render(); $('results').scrollIntoView(); });
+  });
+
+  var tip = $('tip');
+  function show(el, x, y){
+    tip.textContent = el.dataset.tip; tip.hidden = false;
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x - w/2, innerWidth - w - 8)) + 'px';
+    tip.style.top = Math.max(8, y - h - 12) + 'px';
+  }
+  document.addEventListener('pointermove', function(e){ var el=e.target.closest && e.target.closest('[data-tip]'); if(el) show(el, e.clientX, e.clientY); else tip.hidden=true; });
+  document.addEventListener('focusin', function(e){ var el=e.target.closest && e.target.closest('[data-tip]'); if(el){ var r=el.getBoundingClientRect(); show(el, r.left+r.width/2, r.top); } });
+  document.addEventListener('focusout', function(){ tip.hidden=true; });
+  addEventListener('scroll', function(){ tip.hidden=true; }, {passive:true});
+  render();
+})();
+</script>

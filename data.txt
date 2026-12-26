@@ -1,0 +1,425 @@
+#8 M
+8034,00:55:59.90,Lexlee Nick Binarao
+8015,01:00:26.60,Nelvinson Badayos
+8030,01:14:33.10,Francisco Alabat
+8044,01:28:10.70,Nikko Angelo Deguit
+8041,01:32:56.20,Jan jesrael Kilo Kilo
+8026,01:34:48.80,Jeric Jay Santa-an
+8011,01:40:09.70,Chase Xero Bargamento
+8046,01:52:42.00,Styper Jhon Baclayon
+8020,01:54:05.50,Alvin Grefaldeo
+8032,02:02:44.80,Edison Olivar
+8021,02:15:42.20,Merlo Sibi
+8004,02:19:00.10,Marcel John Malayo
+8045,02:20:44.70,Abraham V. Layan
+8040,00:00:00.00,Carl Audren Que
+8023,00:00:00.00,Harry Ducay Paypa
+#8 F
+8033,01:04:32.80,Mia Mae A. Abasula
+8013,01:08:46.90,Fritzie Alcabasa
+8019,01:14:38.60,Amabel Legaspina-Mahinay
+8022,01:28:30.40,Venise Español
+8037,01:28:45.60,Jonamei Basijan
+8009,01:40:12.30,Charmaine Carabio
+8027,01:44:31.20,Rheo Mae Longanay
+8025,01:44:35.50,Mary jane Del carmen
+8024,01:44:37.10,Wilmarie Maribao
+8028,01:44:37.60,Elsa Chevrot
+8007,01:53:22.20,Kiana Lawas
+8012,01:53:45.30,Jacquisa B. Pastor
+15095,01:53:54.70,Loubna Grefaldeo
+8006,01:55:43.40,Rachel Ann Ferenal
+8031,02:02:45.40,Jenilyn Olivar
+8014,02:15:49.80,Joycel Sibi
+8005,02:18:42.90,Phoebe Lendio
+8017,02:20:44.60,Charley Marie Cubol
+8016,02:20:44.70,Eunice Honoridez
+8018,02:26:49.40,Josefa Janson
+8036,02:27:09.60,Rhea Reyes
+8035,02:27:31.70,Manilyn Calderon
+8038,02:41:55.00,Virgie Amarga
+8043,02:42:08.80,Ruby Joy Castro
+8001,00:00:00.00,Maya Meneses
+8002,00:00:00.00,Dara Grace P. Bellen
+#8 F 29 and below
+8029,01:26:49.30,Mhiriel Jade Muñez
+#8 M 29 and below
+8042,01:14:34.90,Janrod Yguinto
+#8 F 30-39
+8039,01:39:18.40,Jeneen Lofranco
+#8 M 30-39
+8008,01:55:43.80,Harvey Lapay
+#8 F 40 and above
+8003,01:21:23.60,Alice Lobiano
+#8 M 40 and above
+8010,01:40:13.20,Hazan Bargamento
+#15 M
+15116,01:29:39.60,Brylle Jay Abasula
+15010,02:00:07.30,Gian Cloyd Libron
+15039,02:02:09.10,Roy Del Valle
+15011,02:10:36.10,Louiegie Nyle Binarao
+15097,02:20:17.00,Welky Fuentes
+15129,02:26:27.30,Francisco M Calago Jr
+15126,02:28:25.10,Joefrey Erguiza Jr.
+15101,02:28:33.40,Jerald Catalan
+15163,02:31:29.80,Jasper John Boral Quitor
+15048,02:31:49.00,Cris Coscos
+15098,02:32:51.00,John Emmanuel Montemayor
+15139,02:35:08.70,James Dean Catipay
+15168,02:35:35.80,Omar Sinal Jr
+15127,02:37:14.00,Jeremy G. Falar
+15141,02:37:23.20,Joseph Robel
+15017,02:40:17.90,Kevin Abella Balobo
+15100,02:42:55.80,Francis Rey Abaño
+15169,02:45:14.50,Hector Careno
+15037,02:46:57.40,Raymond Fernandez
+15035,02:48:00.90,Jorim P. Camansi
+15040,02:55:19.70,Gerami Ruelan
+15029,02:55:53.30,Angelo Abercius De La Fuente
+15016,02:55:54.20,Von Hamoy
+15165,02:57:56.30,Abel Zeus Emmanuel
+15158,03:04:19.30,John Amado P. Sayson
+15160,03:06:40.90,Glenn Louie Canmaong
+15038,03:07:14.50,Sarje Brun
+15058,03:08:00.20,Aldrin Virador
+15057,03:08:01.10,John Paul Apa
+15056,03:08:02.60,John Mark Carumba
+15159,03:08:06.40,Aljon Aban
+15019,03:09:59.80,Joseph Jake Baguio
+15137,03:10:30.50,Rowegie Lambojon
+15024,03:16:49.30,Lyle Francis Bation
+15068,03:17:25.80,Alec James Co
+15064,03:18:47.10,Jun Jethro P. Camansi
+15147,03:19:19.80,Christian Birondo
+15047,03:22:47.40,Jayvee Javines
+15060,03:25:08.70,Clint Dexter Barino
+15036,03:29:38.20,Jude Mathew C. Bandajon
+15052,03:30:59.70,Jacob Frans Tiengo
+15013,03:31:03.80,Eric Tomas
+15083,03:31:35.20,Alwayne A. Caranzo
+15123,03:31:38.00,Johnrey Mojica
+15156,03:34:00.30,Noel Cabahug
+15082,03:36:41.30,John Carlo M. Inot
+15081,03:36:44.80,Jemar B. Aguanta
+15150,03:38:25.30,Baile Anthony Escabillas
+15128,03:38:27.00,Kjiel Abas
+15025,03:38:48.30,Wilmar Lozanes
+15079,03:40:13.10,Roche Comabig
+15033,03:44:16.20,Joefrey Erguiza
+15166,03:44:19.80,John Dejito
+15154,03:46:29.70,Donald Ryan Pepito
+15066,03:46:31.20,Lander Javierto
+15071,03:47:13.60,Josammei Curan
+15111,03:47:17.20,Peter Engracia
+15164,03:47:20.20,Ailen Carmel Defonturom
+15046,03:47:21.60,Allan Piolin Jr
+15080,03:47:25.50,Arnel Ababa
+15073,03:48:36.90,Charles Parba
+15018,03:50:01.70,Jeal Escoton
+15072,03:51:53.40,Christian S. Ricaña
+15099,03:52:18.90,Tom Maluya
+15093,03:52:41.20,Jade Germino
+15041,04:00:58.40,Ray Vincent Anor Balane
+15061,04:01:02.30,Jayson Ray Abellar
+15008,04:11:42.70,Ryan Jr G Abarquez
+15130,04:21:29.90,Rancel James Abejo
+15030,04:21:34.40,Jlrd Flores
+15135,04:22:59.70,Pauline Louie Saraña
+15113,04:23:13.70,Jb Paul Augustine Caberte
+15149,04:23:16.60,Judel Homecillo Dicdican
+15140,04:26:17.30,Michaelangelo Medida
+15133,04:28:53.10,Dwight Jeff Saavedra
+15003,04:29:39.90,Peterson Santos
+15114,04:31:39.20,Ronel Cacho
+15115,04:32:21.80,March Joey Lamanilao
+15148,04:32:45.70,Emeliano Martin Cabreros
+15142,04:45:40.90,Abner II Ramirez
+15075,04:48:48.00,Josh Almonte
+15121,04:52:24.40,Arvhen Alcontin
+15138,04:55:57.80,Archebal Sarigumba
+15006,05:02:57.50,Ryan S Abarquez
+15162,05:07:17.90,Van Melbert Pongase
+15051,05:13:28.50,Wendell Gabriel Azucenas
+15050,05:15:29.60,Donn Allan Largo
+15021,05:26:04.70,Hans Emmanuel E. Duran
+15069,05:46:58.00,Enrico Avila
+15167,00:00:00.00,Dominic Panimdim
+15059,00:00:00.00,Manabu Kubota
+15087,00:00:00.00,Ryan Jake Germino
+15104,00:00:00.00,Antoine Gueranger
+15043,00:00:00.00,Darwin Tonggol
+15014,00:00:00.00,Mignard Aparri
+15077,00:00:00.00,Amer Zedrick Liston
+15078,00:00:00.00,Jan Rodriguez
+#15 F
+15118,02:08:29.70,April Gay A Abasula
+15125,02:16:34.10,Mary Jane Uy
+15151,02:26:44.80,Ledilou Enriquez
+15103,02:29:57.90,Jelian Novilla
+15124,02:31:35.50,Angelica Monsalud
+15023,03:00:16.40,Michelle Ocampo
+15015,03:01:16.20,Ritchie Mae Hortizano
+15146,03:01:29.60,Robin Ayn Vidal
+15026,03:01:52.20,Charito Lozanes
+15155,03:08:42.80,Cecil Arizo
+15062,03:22:03.50,Jilliane Seragon
+15122,03:22:16.10,Shenely Carredo
+15065,03:23:12.50,Daisy Regala
+15022,03:23:18.80,Karen de Guzman
+15031,03:23:21.80,Kaylae Tayona
+15027,03:26:36.90,Lovely Candy Conejos
+15161,03:31:39.50,Angelicka Sheen D. Perales
+15090,03:34:56.00,Princess Jane Agohayon
+15157,03:37:25.90,Ma. Maecayla Dela Paz
+15102,03:38:28.10,Aivel Jumao-as
+15136,03:40:07.60,Hannele Kim Flores
+15145,03:44:04.90,Meslie Caña
+15144,03:44:07.90,Irene Villarta
+15034,03:46:08.60,Lisa Lazaga
+15067,03:46:30.80,Kien Krisha Lodovice
+15108,03:47:16.60,Darah Jane Legarde
+15094,03:47:17.90,Kay Monterozo
+15045,03:48:00.20,Annwen Mañacap
+15012,03:48:19.40,Izabelle Sabio
+15001,03:53:03.90,Harjemie Pasatiempo
+15070,04:01:05.40,Jassel Mae Curan
+15044,04:01:25.80,Khrystal Jaimie G. Jordan
+15009,04:01:41.10,Paige Mariano
+15131,04:01:46.90,Lovely Roxanne Medida
+15049,04:03:58.70,Jamila Liwalug
+15086,04:04:37.20,Christian nacua
+15107,04:04:39.70,Zoey Amodia
+15112,04:04:41.00,Irish Mae Duero
+15106,04:04:41.90,Maecel Angeli Homecillo
+15084,04:05:22.20,Aenina Lyn Baculo
+15002,04:06:57.80,Rosie Zamora
+15004,04:06:58.90,Lorevic Pasicaran
+15134,04:22:53.30,Florwilyn Cayson
+15092,04:25:40.00,Kate Amsyl Abod
+15074,04:32:28.30,Locel L. Navarro
+15096,04:32:33.30,Salve Saz
+15042,04:32:44.10,Maria Jared C. Llenos
+15091,04:38:52.20,Princess Mae L. Ybañez
+15085,04:45:15.30,Aubrey Loreen Alia
+15089,04:45:18.50,Kezia Nunez Mondonedo
+15143,04:45:31.70,Cyril Eullaran
+15053,04:51:31.30,Marianne Hope Villas
+15120,04:52:35.50,Sheila Mae Taladro
+15007,05:02:58.00,Adrianne Leigh G Abarquez
+15109,05:07:17.20,Mara Rosas Ramo
+15110,05:09:28.10,Nichole Angela Amor T. Labiano
+15119,05:13:52.30,Danica Villagonzalo
+15153,05:32:01.80,Mondel Rose Recibido
+15152,05:32:02.10,Geverly Salazar
+15105,05:45:00.50,Sheila Niña Napuli
+15076,00:00:00.00,Joramie Ramo
+15132,00:00:00.00,Natasha Christine Baran
+15054,00:00:00.00,Christine Bugtai
+15088,00:00:00.00,Kimberly Roble
+#15 F 29 and below
+15063,02:28:01.90,Catherine Mayol
+#15 M 29 and below
+15117,02:07:26.60,Pedros Jayhan
+#15 F 30-39
+15055,02:35:35.80,Jean Daryl Bugtai
+#15 M 30-39
+15032,02:19:11.50,Gardo Pelayo
+15028,02:31:56.40,Jennie Noreen De La Fuente
+#15 F 40 and above
+15005,03:00:42.90,Sheila G Abarquez
+#15 M 40 and above
+15020,02:26:36.40,Junrey Optina
+#30 M
+30059,03:16:43.90,Kyle Aventurado
+30078,03:42:31.90,Dante Sornero
+30006,03:42:42.90,Mar Anthony A. Abasula
+30088,04:09:49.90,Jeovanne Orag
+30060,04:23:26.70,Ramonito Torralba
+30063,04:23:46.80,RB Marco Real
+30076,04:25:21.30,Kilven Guevarra
+30015,04:37:34.70,Von Michael Legaspi
+30045,04:51:11.50,Joshua Torres
+30051,05:22:26.20,Laiven Rhenz C. Solon
+30081,05:23:24.10,Bryle Louise Villanueva
+30003,05:31:40.90,Ermelito Sabejon
+30029,05:35:49.60,Jotam Cabañero
+30057,05:35:50.60,Kylle Mon Vincent Angob
+30043,05:35:56.00,John Kyle Rabot
+30080,05:39:22.10,Rueland Parcon
+30053,05:44:56.30,Ranariddh Al-jazri Ibrahim
+30041,05:49:59.50,Shengjung Chen
+30007,05:55:47.60,Rusty Abella Abellana
+30046,05:56:28.60,Elmar kim Sonugan
+30072,05:58:36.60,Raven Cantila
+30071,05:58:38.30,Renan Cantila
+30077,06:09:18.10,Mark Jefferson Aniñon
+30069,06:09:18.30,Hamed Muana
+30052,06:10:04.30,Paul John Manaay
+30086,06:21:30.50,Julvet Alipin
+30082,06:28:25.90,Raymond jay libaton
+30021,06:35:55.10,Earlsel Neri
+30090,06:36:26.10,Jude Habel
+30034,06:40:52.50,Warren Abear
+30017,07:00:17.40,Jullz Schavz
+30025,07:04:13.80,Reymart Ortiguesa
+30048,07:05:15.90,Reel Yvant Catubigan
+30012,07:29:21.10,Raymond Lobrino
+30089,07:29:21.50,Moji Batawang
+30009,07:29:26.00,Raymund Jade Villas
+30013,07:40:42.20,Mark Virtucio
+30002,07:48:00.20,Emerson Sabejon
+30047,07:53:52.90,Christian Alvin Peñaflor
+30008,07:54:37.70,Agapito Yang Jr.
+30038,08:03:33.80,Alfred Dayaganon
+30058,08:04:55.60,Vincent Dior Villanueva
+30039,08:10:20.40,Jefferson Bogsangit
+30023,08:10:22.40,Gio Faustinorio
+30010,08:10:24.80,Christian B. Abarca
+30070,08:11:15.70,Jason Lacerna
+30084,08:15:11.10,Gilbert Salingay
+30014,08:18:20.20,Keith Walter Husham Hernit
+30011,08:23:03.00,Pete Vincent Briones
+30083,08:30:20.80,James Anthony Paras
+30079,08:30:24.40,Mark Niño B. Sesaldo
+30031,08:54:25.10,Faye Eloise Labe
+30049,08:58:49.10,Jefferson Tapulado
+30085,09:00:52.70,Yvrille Sun S. Bankas
+30040,09:22:45.80,Paulo Lagahit
+30001,00:00:00.00,Carlito Gallera Jr.
+30066,00:00:00.00,Mark Joseph Chang
+30032,00:00:00.00,Kim Andre Alvarado
+30044,00:00:00.00,Iben L. Tablada
+30016,00:00:00.00,Almir C. Catapusan
+30056,00:00:00.00,Julius Kilat
+30036,00:00:00.00,Christian Mike Concon
+#30 F
+30068,04:29:52.40,Mary Rose Catamco
+30027,05:59:58.80,Arlene Togeno
+30004,06:01:48.10,Aida Pacquiao
+30067,06:10:35.70,Alexandra Bigno
+30075,06:25:34.20,Quennie Belle Quilog
+30020,06:35:53.90,Cherryfel Pitogo
+30028,06:39:41.40,Lowe Jane Atienza
+30026,06:40:53.50,jhanniephine Lucero
+30061,07:40:47.30,Necca Paz Caballero
+30050,07:56:08.20,Joyce Xu
+30005,07:56:11.60,Sheralee Empeno
+30054,08:06:21.70,Ameera May A Mendaros
+30037,08:09:49.40,Donna Gibb Montecillo
+30087,08:39:04.40,Mme Aphrodite Ybañez
+30064,08:39:06.30,Georgette Ygoña
+30055,08:54:37.20,Winslet P. Palang
+30024,08:54:43.60,Shelby Gwhen Beduya
+30033,00:00:00.00,Susiefi Sildora
+30030,00:00:00.00,Therese Marie Dela Paz
+30065,00:00:00.00,Mharlee Mae Cabalquinto
+30019,00:00:00.00,Debbie Rose Villanueva
+30018,00:00:00.00,Christhel Joy C. Escarlan
+#30 F 29 and below
+30022,06:03:41.20,Cielo Maria Segovia
+#30 M 29 and below
+30062,04:09:46.90,Jhun ville beltran
+#30 F 30-39
+30042,06:04:36.20,Liezyl Mendez
+#30 M 30-39
+30074,04:29:36.50,Joseph Arnel Emia
+#30 F 40 and above
+30035,06:31:25.30,Rebecca Bagalihog
+#30 M 40 and above
+30073,04:25:22.60,Anton Lundqvist
+#50 M
+50065,06:22:31.50,Jemvert Tecson
+50072,06:43:54.50,Arthur Bascones
+50058,07:31:40.20,Renz Mugot
+50043,07:55:24.80,Ryan Albert Raagas
+50074,07:55:33.20,Mitch Brian Lacson
+50022,08:27:17.30,Renz Ivan Blabagno
+50012,08:27:18.50,Angelo Halvard Pegarido
+50088,08:30:13.60,Dominic Panimdim
+50063,08:31:11.50,Glizzyliza Rabor
+50036,08:35:48.20,Fortunato Ersan II
+50083,08:38:32.80,James Louie Callino
+50078,08:39:59.00,Madried Aparre
+50010,08:42:57.50,Nicger Saldana
+50082,08:44:48.30,Morny Tundag
+50041,08:56:39.50,Ethan Marie Rezaba
+50060,08:56:45.10,Janine Lawas
+50054,09:06:06.10,Mark Paquibot
+50066,09:14:28.60,Prince Marvelous Lawas
+50067,09:22:23.20,Alfred Noel Abad
+50068,09:27:44.00,Jornel Herminio
+50002,09:35:47.20,Noel Casinillo
+50020,09:41:13.10,Carlos Jose Roble
+50049,09:41:54.20,Larry Victoriano
+50077,09:44:26.70,Rommel Buayan
+50026,09:44:29.20,Junrey Rentillosa
+50027,09:47:20.10,Renze S. Tanginan
+50013,09:48:40.40,Arnel Butaya
+50004,09:48:53.40,Jonn Jasper Ejoc
+50050,09:59:27.90,Roldan Villaban
+50045,10:04:10.80,Ryan Mejias
+50081,10:04:45.80,Rosendo Anoos
+50008,10:10:46.00,Eruel G Balaba
+50006,10:10:48.70,Marc-Eduard Navarro
+50073,10:11:01.10,Mark Nadela
+50017,10:13:50.70,Michael James Cabatuan
+50032,10:27:58.60,Paul Jimbo Uy
+50057,10:30:23.90,John Lloyd Pasco Ebo
+50040,10:45:49.60,Edrian Pentado
+50069,10:45:51.20,Lloyd Niño Ombos
+50037,10:58:19.60,Jemmylo talaboc
+50087,10:58:38.90,Cristopher Bob Nadela
+50046,11:06:28.60,Van Gabriel Alcazar
+50033,11:13:23.00,RG Nino Gomez
+50086,11:18:06.40,Christian Nacua
+50035,11:28:53.50,Ricssie Jay Germino
+50044,11:29:32.70,Shaun Francisco
+50051,11:39:41.00,Rednat Villarante
+50007,11:59:25.60,JP Alegarme
+50061,12:01:46.90,John Paul Sarabia
+50056,12:14:32.60,Duane Salazar
+50019,12:15:30.00,Diether Tabañag
+50031,12:15:49.20,Jonathaniel Apurado
+50064,12:16:07.70,Gerry A. Maureal
+50080,12:16:16.90,Violet Tombrose Compra
+50018,12:29:27.70,Joey Gomez
+50024,12:30:01.10,Emerson Lira
+50062,12:30:17.30,Jemwel James Baylosis
+50001,12:48:29.20,Ian Emmanuel R. Alvizo
+50070,12:56:45.40,Ryan Sedon
+50009,13:05:27.40,Alrie Ybas
+50079,13:06:19.30,Charles Nicolas Martinez
+50011,13:10:25.60,Philip Gabriel Saldo
+50042,13:11:14.10,Pierre Luigi Lumongsud
+50034,13:11:14.50,Jose Dominic Lauchengco
+50028,13:11:15.10,Daryl Carabio
+50030,13:11:15.90,Jurgen Niño Alcomendras
+50021,13:59:38.70,Ariel Pabon Dumalag
+50048,13:59:51.60,Aries Eniola
+50055,14:12:12.60,Roger Ando
+50025,14:13:06.80,Jherald Kyle Doron
+50015,14:13:13.00,Fortune Edward Balmes
+50038,00:00:00.00,Jebbrys Largo
+50005,00:00:00.00,Gabriel Mirar
+#50 F
+50071,08:38:50.00,Lyrah Marie Ejercito
+50052,09:45:36.00,Khryns Pascua Saranillo
+50059,10:04:44.60,Joanna Marie Tejas
+50075,10:38:04.10,Annelyn Aguilar
+50085,11:29:49.20,Kimberly Roble
+50014,12:15:56.80,Cherry Jane B. Peque
+50039,13:26:29.80,Caren Carrillo
+50023,13:52:46.90,Claire Alipoyo
+50084,00:00:00.00,Marlis Deiparine Kuczera
+#50 F 29 and below
+50016,11:18:05.30,Ray Lyka Yerro
+#50 M 29 and below
+50076,07:45:50.70,Marth Abello
+#50 F 30-39
+50047,10:35:18.50,Norly Jane Paylado
+#50 M 30-39
+50029,07:31:41.70,Justin Apurado
+#50 F 40 and above
+50003,10:49:44.50,Claire Camposo
+#50 M 40 and above
+50053,08:18:22.50,Camelo Jr. Mercado
