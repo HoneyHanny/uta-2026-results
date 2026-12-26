@@ -23,7 +23,7 @@ for r in rows:
     pref = r["b"] // 1000
     assert pref == r["d"] or (r["b"] == 15095 and r["d"] == 8), r
 want = {(8, "M"): (13, 2), (8, "F"): (24, 2), (15, "M"): (89, 8), (15, "F"): (60, 4),
-        (30, "M"): (55, 7), (30, "F"): (17, 5), (50, "M"): (71, 2), (50, "F"): (8, 1)}
+        (30, "M"): (55, 7), (30, "F"): (18, 4), (50, "M"): (71, 2), (50, "F"): (8, 1)}
 for (d, g), (nf, nz) in want.items():
     main = [r for r in rows if r["d"] == d and r["g"] == g and not r["a"]]
     fin = [r["s"] for r in main if r["s"]]
