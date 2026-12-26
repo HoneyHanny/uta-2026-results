@@ -95,5 +95,8 @@ page = (HERE / "template.html").read_text(encoding="utf-8")
 for k, v in {"F": F, "N": N, "T": T, "SHARE": f"{100 * F / T:.1f}%", "FIELD": "".join(field), "DNF": "".join(dnf), "DATA": data}.items():
     page = page.replace("{{" + k + "}}", str(v))
 assert "{{" not in page
-(HERE / "ultra-trail-alegria-2026.html").write_text(page, encoding="utf-8")
+wrapper = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+           '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
+           '<style>:root{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>\n</head>\n<body>\n')
+(HERE / "index.html").write_text(wrapper + page + "\n</body>\n</html>\n", encoding="utf-8")
 print("written", len(page.encode()), "bytes")

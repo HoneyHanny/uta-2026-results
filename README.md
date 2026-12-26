@@ -8,7 +8,7 @@ Source: https://racetechph.com/uploadedresult/ultra-trail-alegria-2026 (copied 4
 - `data.txt`: results transcribed from the source (`bib,time,name`; time `00:00:00.00` = no recorded finish time)
 - `template.html`: page template
 - `build.py`: parses `data.txt`, runs consistency checks, fills the template
-- `ultra-trail-alegria-2026.html`: generated page
+- `index.html`: generated page (served by GitHub Pages)
 
 ## Build
 ```
